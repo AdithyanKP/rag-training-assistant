@@ -1,0 +1,16 @@
+{
+  "name": "presto-training-bot",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace server",
+    "dev:client": "npm run dev --workspace client",
+    "install:all": "npm install --workspaces",
+    "seed": "npm run seed --workspace server",
+    "ingest": "npm run ingest --workspace server",
+    "start": "npm run start --workspace server"
+  }
+}
