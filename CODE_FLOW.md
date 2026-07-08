@@ -329,7 +329,7 @@ POSTGRES_URL=postgres://postgres:postgres@localhost:5432/training_bot
 QDRANT_URL=http://localhost:6333
 QDRANT_COLLECTION=training_chunks
 OLLAMA_URL=http://localhost:11434
-OLLAMA_CHAT_MODEL=llama3.2
+OLLAMA_CHAT_MODEL=tinyllama
 OLLAMA_EMBED_MODEL=nomic-embed-text
 PORT=4000
 CLIENT_ORIGIN=http://localhost:5173
@@ -374,4 +374,3 @@ If answers are too basic, check:
 - Ollama chat model is pulled.
 - `server/kb` has relevant Markdown articles.
 - `npm run ingest` or the Docker `api` startup completed successfully.
-

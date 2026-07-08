@@ -47,7 +47,7 @@ If you prefer running Node on Windows and only using Docker for infrastructure:
 ```powershell
 Copy-Item .env.example .env
 docker compose up -d postgres qdrant ollama
-docker compose exec ollama ollama pull llama3.2
+docker compose exec ollama ollama pull tinyllama
 docker compose exec ollama ollama pull nomic-embed-text
 npm install
 npm run seed
